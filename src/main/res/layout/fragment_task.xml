@@ -1,0 +1,44 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="My Tasks 📋"
+        android:textSize="26sp"
+        android:layout_gravity="center_horizontal"
+        android:letterSpacing="0.05"
+        android:textColor="@color/textPrimary" />
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CREATE NEW TASK"
+        android:textAllCaps="true"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/primary" />
+
+    <Button
+        android:id="@+id/btnWeb"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Browse Web"
+        android:layout_gravity="center_horizontal"
+        android:backgroundTint="@color/secondary" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="16dp"
+        android:clipToPadding="false"
+        android:paddingBottom="10dp" />
+
+</LinearLayout>

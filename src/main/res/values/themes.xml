@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.TaskManagerApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/bg</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primary</item>
+
+        <!-- Buttons -->
+        <item name="materialButtonStyle">@style/Widget.Material3.Button</item>
+
+    </style>
+
+    <style name="Theme.TaskManagerApp" parent="Base.Theme.TaskManagerApp" />
+
+</resources>
